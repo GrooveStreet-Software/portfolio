@@ -309,6 +309,25 @@ a {
   padding-top: 0.12rem;
 }
 
+.cv-cert-link {
+  margin-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.cv-cert-link a {
+  border-bottom: 1px solid rgba(168, 64, 31, 0.35);
+  padding-bottom: 0.15rem;
+}
+
+.cv-cert-link a:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
 .cv-foot {
   display: flex;
   justify-content: space-between;

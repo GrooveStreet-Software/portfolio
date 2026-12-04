@@ -85,7 +85,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
   const spyTargets = navLinks
-    .map(link => document.querySelector(link.getAttribute('href')))
+    .map(link => {
+      const href = link.getAttribute('href') || '';
+      if (href.startsWith('index.html#')) {
+        if (!/index\.html$/.test(location.pathname)) return null;
+        return document.querySelector(href.slice('index.html'.length));
+      }
+      if (href.startsWith('#')) return document.querySelector(href);
+      return null;
+    })
     .filter(Boolean);
 
   if (spyTargets.length && 'IntersectionObserver' in window) {
@@ -200,7 +208,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  loadGithubStats();
+  if (document.querySelector('[data-live]')) {
+    loadGithubStats();
+  }
 
   async function loadVisitCount() {
     const el = document.querySelector('[data-visitor-count]');
