@@ -6,8 +6,8 @@
   --paper-dim: #d6cec2;
   --muted: #a39b8f;
   --faint: #736c62;
-  --ember: #e36b3d;
-  --ember-soft: rgba(227, 107, 61, 0.12);
+  --green: #4ade80;
+  --green-soft: rgba(74, 222, 128, 0.14);
   --line: rgba(243, 237, 228, 0.13);
   --line-strong: rgba(243, 237, 228, 0.28);
   --font-sans: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
@@ -36,7 +36,7 @@ html {
 body {
   min-height: 100dvh;
   background:
-    radial-gradient(90rem 50rem at 92% -12%, rgba(227, 107, 61, 0.1), transparent 55%),
+    radial-gradient(90rem 50rem at 92% -12%, rgba(74, 222, 128, 0.1), transparent 55%),
     var(--ink);
   color: var(--paper);
   font-family: var(--font-sans);
@@ -58,7 +58,7 @@ body::after {
 }
 
 ::selection {
-  background: var(--ember);
+  background: var(--green);
   color: var(--ink);
 }
 
@@ -80,7 +80,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--ember);
+  outline: 2px solid var(--green);
   outline-offset: 3px;
 }
 
@@ -146,7 +146,7 @@ textarea {
   height: 5px;
   margin-left: 2px;
   border-radius: 50%;
-  background: var(--ember);
+  background: var(--green);
   vertical-align: 0.12em;
 }
 
@@ -173,7 +173,7 @@ textarea {
   right: 0;
   bottom: -1px;
   height: 1px;
-  background: var(--ember);
+  background: var(--green);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s var(--ease);
@@ -205,7 +205,7 @@ textarea {
 }
 
 .nav-cv:hover {
-  background: var(--ember);
+  background: var(--green);
 }
 
 .nav-cv:active {
@@ -286,16 +286,16 @@ textarea {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--ember);
-  box-shadow: 0 0 0 0 rgba(227, 107, 61, 0.45);
+  background: var(--green);
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.45);
   animation: pulse 2.4s ease-out infinite;
   flex: none;
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(227, 107, 61, 0.45); }
-  70% { box-shadow: 0 0 0 7px rgba(227, 107, 61, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(227, 107, 61, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.45); }
+  70% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
 }
 
 .hero h1 {
@@ -310,7 +310,7 @@ textarea {
 .hero h1 em {
   font-style: italic;
   font-weight: 400;
-  color: var(--ember);
+  color: var(--green);
 }
 
 .hero h1 .scramble {
@@ -357,7 +357,7 @@ textarea {
 }
 
 .btn-primary {
-  background: var(--ember);
+  background: var(--green);
   color: #160f0b;
 }
 
@@ -390,7 +390,7 @@ textarea {
   border: 1px solid var(--line-strong);
   background: var(--ink-3);
   box-shadow:
-    0 36px 70px -38px rgba(227, 107, 61, 0.32),
+    0 36px 70px -38px rgba(74, 222, 128, 0.32),
     0 24px 50px -35px rgba(0, 0, 0, 0.9);
   animation: levitate 7s ease-in-out infinite;
   will-change: transform;
@@ -463,7 +463,7 @@ textarea {
 }
 
 .marquee-track span:nth-child(even) {
-  color: var(--ember);
+  color: var(--green);
 }
 
 @keyframes marquee {
@@ -499,11 +499,11 @@ textarea {
 
 .section-head a {
   color: var(--paper);
-  border-bottom: 1px solid var(--ember);
+  border-bottom: 1px solid var(--green);
 }
 
 .section-head a:hover {
-  color: var(--ember);
+  color: var(--green);
 }
 
 /* About */
@@ -562,8 +562,8 @@ textarea {
 }
 
 .about-copy a {
-  color: var(--ember);
-  border-bottom: 1px solid rgba(227, 107, 61, 0.4);
+  color: var(--green);
+  border-bottom: 1px solid rgba(74, 222, 128, 0.4);
 }
 
 .about-personal {
@@ -637,7 +637,7 @@ textarea {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ember);
+  color: var(--green);
 }
 
 .text-link:hover {
@@ -667,7 +667,7 @@ textarea {
 .exp-num {
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: var(--ember);
+  color: var(--green);
   letter-spacing: 0.08em;
   padding-top: 0.4rem;
 }
@@ -734,7 +734,7 @@ textarea {
   grid-row: span 2;
   padding: clamp(1.5rem, 3vw, 2.35rem);
   background:
-    radial-gradient(38rem 22rem at 100% 0%, rgba(227, 107, 61, 0.09), transparent 70%),
+    radial-gradient(38rem 22rem at 100% 0%, rgba(74, 222, 128, 0.09), transparent 70%),
     var(--ink-2);
 }
 
@@ -756,7 +756,7 @@ textarea {
 .project-arrow {
   font-size: 1.25rem;
   line-height: 1;
-  color: var(--ember);
+  color: var(--green);
   transition: transform 0.3s var(--ease), color 0.25s ease;
 }
 
@@ -814,7 +814,7 @@ textarea {
 .cve-list li span {
   font-family: var(--font-mono);
   font-size: 0.66rem;
-  color: var(--ember);
+  color: var(--green);
   letter-spacing: 0.04em;
 }
 
@@ -919,14 +919,14 @@ textarea {
   font-size: 0.6rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: var(--ember);
+  color: var(--green);
 }
 
 .cert-card-text {
   justify-content: space-between;
-  background: var(--ember);
+  background: var(--green);
   color: #17100c;
-  border-color: var(--ember);
+  border-color: var(--green);
   padding: 1.15rem;
   min-height: 100%;
 }
@@ -981,7 +981,7 @@ textarea {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--ember);
+  background: var(--green);
   box-shadow: 0 0 0 4px var(--ink);
 }
 
@@ -1003,7 +1003,7 @@ textarea {
 .org {
   margin-top: 0.25rem;
   font-size: 0.85rem;
-  color: var(--ember);
+  color: var(--green);
 }
 
 .tl-body ul {
@@ -1087,7 +1087,7 @@ textarea {
   font-size: 0.55rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--ember);
+  color: var(--green);
   white-space: nowrap;
 }
 
@@ -1146,7 +1146,7 @@ textarea {
 }
 
 .contact-list a:hover {
-  color: var(--ember);
+  color: var(--green);
 }
 
 .social-links {
@@ -1168,8 +1168,8 @@ textarea {
 }
 
 .social-links a:hover {
-  color: var(--ember);
-  border-color: var(--ember);
+  color: var(--green);
+  border-color: var(--green);
 }
 
 .contact-form {
@@ -1218,8 +1218,8 @@ textarea {
 .field input:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--ember);
-  box-shadow: 0 0 0 3px rgba(227, 107, 61, 0.14);
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.14);
 }
 
 .contact-form .btn {
@@ -1251,7 +1251,7 @@ textarea {
 .footer-mark {
   font-family: var(--font-mono);
   font-size: 0.95rem;
-  color: var(--ember);
+  color: var(--green);
 }
 
 .footer-meta {
