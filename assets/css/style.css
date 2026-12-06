@@ -742,6 +742,10 @@ textarea {
     var(--ink-2);
 }
 
+.project-grid--four .project-featured {
+  grid-row: auto;
+}
+
 .project-head {
   display: flex;
   align-items: flex-start;
