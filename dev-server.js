@@ -63,8 +63,18 @@ const server = http.createServer((req, res) => {
     }
     fs.readFile(filePath, (readErr, data) => {
       if (readErr) {
-        res.writeHead(404, { 'Content-Type': 'text/plain' });
-        res.end('404 Not Found');
+        fs.readFile(path.join(root, '404.html'), (notFoundErr, notFoundHtml) => {
+          if (notFoundErr) {
+            res.writeHead(404, { 'Content-Type': 'text/plain' });
+            res.end('404 Not Found');
+            return;
+          }
+          const html = isStatic
+            ? notFoundHtml.toString()
+            : notFoundHtml.toString().replace('</body>', liveReload + '\n</body>');
+          res.writeHead(404, { 'Content-Type': mime['.html'], 'Cache-Control': 'no-store' });
+          res.end(html);
+        });
         return;
       }
       const ext = path.extname(filePath).toLowerCase();

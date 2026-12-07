@@ -1,6 +1,6 @@
 (() => {
   const ACCOUNTS = ['Jacked-cpu'];
-  const PER_ACCOUNT = 5;
+  const COUNT = 4;
 
   const grid = document.getElementById('project-grid');
   if (!grid) return;
@@ -24,7 +24,15 @@
     });
   };
 
-  const describe = (repo) => repo.description || 'No description provided.';
+  const DESCRIPTIONS = {
+    MAYUNDO: 'Reverse engineering a PyInstaller-packed Windows spyware and USB worm, with hashes, IOCs and cleanup steps.',
+    SSHole: 'CVE-2026-123158 lab: OpenSSH password-auth bypass on musl without PAM, reproduced in an Alpine VM.',
+    java4shell: 'CVE-2026-114938 lab harness for the OpenJDK Base64 intrinsic memory corruption, with mitigation modes.',
+    samba: 'Six verified SMB and privilege-escalation proof-of-concepts with reverse-shell tooling and reproduction steps.',
+    vulnmart: 'Deliberately vulnerable PHP storefront for practising web exploitation end to end.'
+  };
+
+  const describe = (repo) => DESCRIPTIONS[repo.name] || repo.description || 'No description provided.';
 
   const language = (repo) => repo.language || 'Code';
 
@@ -86,8 +94,10 @@
 
     return repos
       .filter((repo) => !repo.fork && !repo.private)
-      .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
-      .slice(0, PER_ACCOUNT)
+      .sort((a, b) =>
+        new Date(b.updated_at) - new Date(a.updated_at) ||
+        b.stargazers_count - a.stargazers_count)
+      .slice(0, COUNT)
       .map((repo) => ({ ...repo, account }));
   }
 
@@ -97,12 +107,15 @@
       const repos = results
         .filter((result) => result.status === 'fulfilled')
         .flatMap((result) => result.value)
-        .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
+        .sort((a, b) =>
+          new Date(b.updated_at) - new Date(a.updated_at) ||
+          b.stargazers_count - a.stargazers_count)
+        .slice(0, COUNT);
 
       if (!repos.length) return;
 
       grid.innerHTML = repos.map(card).join('');
-      grid.classList.toggle('project-grid--four', repos.length === 4);
+      grid.classList.toggle('project-grid--four', repos.length === COUNT);
       observeReveals();
     } catch (error) {
       console.warn('Could not load latest GitHub projects:', error);

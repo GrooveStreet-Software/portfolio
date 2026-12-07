@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>atg | CV</title>
-  <meta name="description" content="Curriculum vitae for Atigo Paul Odoch, cybersecurity expert, penetration tester and software engineering student at Mbarara University of Science and Technology.">
+  <meta name="description" content="Curriculum vitae for Atigo Paul Odoch, red teamer, reverse engineer and security researcher in Kampala, Uganda.">
   <meta name="theme-color" content="#f4efe6">
+  <link rel="icon" type="image/png" href="assets/images/atigo-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -19,6 +20,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="cv-bar">
     <a href="index.html" class="cv-back">← Portfolio</a>
     <span class="cv-bar-title">Curriculum vitae</span>
@@ -30,9 +32,9 @@
       <div>
         <p class="cv-kicker">Kampala, Uganda · Available for select work</p>
         <h1>Atigo Paul<br>Odoch</h1>
-        <p class="cv-role">Software Engineer · AI Engineer · Network Engineer · Security Researcher</p>
+        <p class="cv-role">Software Engineer · Red Teamer · Reverse Engineer · Security Researcher</p>
       </div>
-      <ul class="cv-contact">
+      <ul class="cv-contact" role="list">
         <li><a href="mailto:atgodoch@gmail.com">atgodoch@gmail.com</a></li>
         <li><a href="tel:+256774778164">+256 774 778164</a></li>
         <li><a href="https://wa.me/256774778164" target="_blank" rel="noopener">wa.me/256774778164</a></li>
@@ -44,7 +46,7 @@
 
     <section class="cv-section">
       <h2>Profile</h2>
-      <p class="cv-lead">Software, AI and network engineer and cybersecurity researcher. I study software engineering at Mbarara University of Science and Technology and build software, AI systems and networks, then stress them with penetration testing and reproducible exploit research. I completed an AI engineering internship at <a href="https://deepshiftai.com/" target="_blank" rel="noopener">Deep Shift AI</a> and lead the cybersecurity division at MUCOSA. I also founded GrooveStreet, a Kampala studio building websites, software and digital tools for growing businesses.</p>
+      <p class="cv-lead">Software engineer and security researcher based in Kampala. I work across red teaming, reverse engineering, malware analysis and RCE research, then build software, AI systems and networks with security in the requirements. I completed an AI engineering internship at <a href="https://deepshiftai.com/" target="_blank" rel="noopener">Deep Shift AI</a>, lead the cybersecurity division at MUCOSA and founded GrooveStreet, my platform at groovestreet.online.</p>
     </section>
 
     <section class="cv-section">
@@ -78,8 +80,8 @@
         </div>
         <p class="cv-org">MUCOSA · Mbarara University of Science and Technology</p>
         <ul>
-          <li>Lead the student cybersecurity division: hands-on labs, CTFs and security awareness.</li>
-          <li>Coordinate division research, tooling and the training calendar.</li>
+          <li>Lead the student cybersecurity division: hands-on labs, CTFs, red team drills and security awareness.</li>
+          <li>Coordinate division research, tooling and the training calendar, including reverse engineering and RCE study sessions.</li>
         </ul>
       </article>
       <article class="cv-entry">
@@ -106,21 +108,37 @@
       </article>
       <article class="cv-entry">
         <div class="cv-entry-head">
-          <h3>SMBGhost RCE PoC</h3>
-          <span>Windows · Python</span>
+          <h3>MAYUNDO malware analysis</h3>
+          <span>Public · Reverse engineering</span>
         </div>
-        <p class="cv-org">CVE-2020-0796 · Windows 10 1903 / 1909</p>
-        <p>Kernel offset collection, SMBv3 compression and a SYSTEM shell chain for authorised lab testing.</p>
+        <p class="cv-org">github.com/Jacked-cpu/MAYUNDO</p>
+        <p>Reverse engineered a PyInstaller-packed Windows spyware and USB worm. Mapped USB propagation, registry persistence, ChaCha20, AES and RC4 C2 traffic, credential harvesting and anti-VM or anti-debug tricks. Published hashes, IOCs and USB cleanup steps.</p>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3>SSHole CVE lab</h3>
+          <span>Public · Python</span>
+        </div>
+        <p class="cv-org">github.com/Jacked-cpu/SSHole · CVE-2026-123158</p>
+        <p>Reproduced the OpenSSH password-authentication bypass on musl without PAM using an Alpine victim VM and a Paramiko client. Documented affected conditions, impact and mitigation.</p>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3>Java4Shell CVE lab</h3>
+          <span>Public · PowerShell</span>
+        </div>
+        <p class="cv-org">github.com/Jacked-cpu/java4shell · CVE-2026-114938</p>
+        <p>Built an isolated harness for the OpenJDK Base64 intrinsic memory corruption, with vulnerable and mitigated JVM modes, AVX-512 capability checks and a crash trigger for authorised labs.</p>
       </article>
     </section>
 
     <section class="cv-section">
       <h2>Technical skills</h2>
       <dl class="cv-skills">
-        <div><dt>Offensive</dt><dd>Nmap, Burp Suite, Metasploit, Wireshark, exploit development, privilege escalation</dd></div>
+        <div><dt>Offensive</dt><dd>Nmap, Burp Suite, Metasploit, Wireshark, red teaming, reverse engineering, malware analysis, exploit development, privilege escalation, RCE research</dd></div>
         <div><dt>Networking</dt><dd>TCP/IP, routing, switching, firewalls, segmentation, traffic analysis</dd></div>
-        <div><dt>Engineering</dt><dd>Python, Django, JavaScript, Node.js, PHP, C, Bash, Git, secure API design</dd></div>
-        <div><dt>Systems</dt><dd>Linux administration, Docker, AWS, Azure, network monitoring</dd></div>
+        <div><dt>Engineering</dt><dd>Python, Java, JavaScript, HTML, PHP, Django, Node.js, C, Bash, Git, secure API design</dd></div>
+        <div><dt>Systems</dt><dd>Kali Linux, Linux administration, Docker, AWS, Azure, network monitoring</dd></div>
         <div><dt>AI</dt><dd>Model training and evaluation, Claude, Google Vertex AI, Amazon Bedrock, agents, tool use</dd></div>
         <div><dt>Design</dt><dd>General software design, UI implementation, computer graphics</dd></div>
       </dl>
@@ -161,8 +179,8 @@
 
     <section class="cv-section">
       <h2>Certifications</h2>
-      <ul class="cv-certs">
-        <li><span>CompTIA</span>Network+ (N10-008) — Certified</li>
+      <ul class="cv-certs" role="list">
+        <li><span>CompTIA</span>Network+ (N10-008), Certified</li>
         <li><span>Anthropic</span>Claude 101</li>
         <li><span>Anthropic</span>Claude Code in Action</li>
         <li><span>Anthropic</span>Introduction to Claude Cowork</li>
@@ -174,7 +192,7 @@
         <li><span>Anthropic</span>AI Fluency: AI Capabilities &amp; Limitations</li>
         <li><span>Anthropic</span>AI Fluency for students</li>
         <li><span>PayPal × Anthropic</span>AI Fluency for Small Businesses</li>
-        <li><span>In progress</span>eJPT — eLearnSecurity Junior Penetration Tester</li>
+        <li><span>In progress</span>eJPT, eLearnSecurity Junior Penetration Tester</li>
         <li><span>In progress</span>Linux Essentials</li>
               </ul>
               <p class="cv-cert-link"><a href="qualifications">View the full certificate library <span aria-hidden="true">↗</span></a></p>
@@ -185,12 +203,30 @@
       <dl class="cv-details">
         <div><dt>Date of birth</dt><dd>13 September 2001</dd></div>
         <div><dt>Languages</dt><dd>English, Langi, Luganda, Lusoga, Kiswahili, Runyankore</dd></div>
-        <div><dt>Interests</dt><dd>Music, art, video games, workouts, rugby, vibe coding</dd></div>
+        <div><dt>Interests</dt><dd>Cat videos and cyberattack news or tutorials on TikTok, music, art, video games, workouts, rugby. My day starts with a Predator.</dd></div>
+      </dl>
+    </section>
+
+    <section class="cv-section">
+      <h2>Referees</h2>
+      <dl class="cv-details">
+        <div>
+          <dt>Peter Byamugisha</dt>
+          <dd>Chief Executive Officer, Deep Shift AI<br>Via office: <a href="mailto:info@deepshiftai.com">info@deepshiftai.com</a>, <a href="tel:+256761440460">+256 761 440 460</a></dd>
+        </div>
+        <div>
+          <dt>Simon Peter Nkuyahaga</dt>
+          <dd>Group CEO, HGZ Group<br>Via office: <a href="mailto:hgztechnologieslimited@gmail.com">hgztechnologieslimited@gmail.com</a>, <a href="tel:+256782014287">+256 782 014 287</a></dd>
+        </div>
+        <div>
+          <dt>Peter Asizu</dt>
+          <dd>Systems Manager, TheICTLabs<br>Via office: <a href="mailto:info@theictlabs.com">info@theictlabs.com</a>, <a href="tel:+256703136416">+256 703 136 416</a></dd>
+        </div>
       </dl>
     </section>
 
     <footer class="cv-foot">
-      <p>References available on request.</p>
+      <p>Kampala, Uganda</p>
       <p>Portfolio: <a href="index.html">atg | cybersecurity expert</a></p>
     </footer>
   </main>
@@ -201,7 +237,7 @@
       <button class="cv-modal-close" aria-label="Close dialog">×</button>
     </form>
     <h2 id="cvModalTitle">Let's work together.</h2>
-    <p>I'm available for security work, AI engineering and software design. Reach me directly and I'll reply quickly.</p>
+    <p>I'm available for red team engagements, reverse engineering, security research and software design. Reach me directly and I'll reply quickly.</p>
     <div class="cv-modal-actions">
       <a href="tel:+256774778164" class="cv-action cv-action-dark">
         <span>Call</span>

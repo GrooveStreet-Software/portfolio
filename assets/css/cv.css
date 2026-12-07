@@ -1,6 +1,5 @@
 :root {
   --paper: #f4efe6;
-  --paper-2: #ece5d9;
   --ink: #17130f;
   --muted: #5f574d;
   --faint: #8a8174;
@@ -39,6 +38,22 @@ a {
   outline-offset: 3px;
 }
 
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100%;
+  z-index: 120;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 .cv-bar {
   position: sticky;
   top: 0;
@@ -48,7 +63,8 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.7rem clamp(1rem, 4vw, 2rem);
-  background: rgba(244, 239, 230, 0.92);
+  background-color: rgba(244, 239, 230, 0.92);
+  background-image: repeating-linear-gradient(135deg, rgba(168, 64, 31, 0.045) 0 1px, transparent 1px 12px);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
@@ -79,10 +95,15 @@ a {
   background: var(--ink);
   color: var(--paper);
   letter-spacing: 0.04em;
+  transition: background 0.25s ease, transform 0.2s ease;
 }
 
 .cv-download:hover {
   background: var(--accent);
+}
+
+.cv-download:active {
+  transform: translateY(1px);
 }
 
 .cv {
@@ -280,6 +301,17 @@ a {
   font-size: 0.84rem;
   line-height: 1.5;
   color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.cv-details dd a {
+  color: var(--accent);
+  border-bottom: 1px solid rgba(168, 64, 31, 0.35);
+}
+
+.cv-details dd a:hover {
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .cv-certs {
